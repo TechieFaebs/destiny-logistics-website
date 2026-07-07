@@ -33,7 +33,7 @@ To view this project locally:
 
 1. Clone the repository
 
-git clone https://github.com/TechieFaebs/destiny-logistics.git
+
 
 2. Open the project folder
 
